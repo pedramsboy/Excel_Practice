@@ -1,0 +1,16 @@
+{
+  "require": {
+    "ext-pdo": "*",
+    "phpoffice/phpspreadsheet": "^5.1",
+    "slim/slim": "^4.15",
+    "slim/psr7": "^1.7",
+    "psr/container": "^2.0",
+    "php-di/php-di": "^7.1",
+    "vlucas/phpdotenv": "^5.6"
+  },
+  "autoload": {
+    "psr-4": {
+      "": "src/"
+    }
+  }
+}
